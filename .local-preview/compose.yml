@@ -1,0 +1,17 @@
+services:
+  preview:
+    network_mode: bridge
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:4000:4000"
+    volumes:
+      - type: bind
+        source: ..
+        target: /site
+        read_only: true
+      - type: volume
+        source: output
+        target: /preview
+volumes:
+  output:

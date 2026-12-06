@@ -1,6 +1,8 @@
 _site
 Gemfile.lock
 Gemfile
+!/.local-preview/Gemfile
+!/.local-preview/Gemfile.lock
 npm-debug.log
 *.crdownload
 package-lock.json
