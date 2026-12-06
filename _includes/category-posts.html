@@ -1,0 +1,9 @@
+{% assign category_name = include.name | strip | downcase %}
+{% assign category_posts = "" | split: "," %}
+{% for category_bucket in site.categories %}
+  {% assign bucket_name = category_bucket[0] | strip | downcase %}
+  {% if bucket_name == category_name %}
+    {% assign category_posts = category_posts | concat: category_bucket[1] %}
+  {% endif %}
+{% endfor %}
+{% assign category_posts = category_posts | uniq | sort: 'date' | reverse %}

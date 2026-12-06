@@ -51,14 +51,19 @@
   # RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
   RewriteRule ^ https://www.insiderlondon.com%{REQUEST_URI} [L,NE,R=301]
 
+  # Preserve the former flat category URLs and use the directory-style archives.
+  RewriteRule ^blog/category/(engineering|innovation)(?:\.html)?$ /blog/category/$1/ [R=301,L]
+
   # Consider removing this.
   RewriteCond %{THE_REQUEST} ^(GET|HEAD)\ /.+\.html\ https
   RewriteCond %{REQUEST_FILENAME} !^google
   RewriteRule ^(.+)\.html$ https://%{HTTP_HOST}/$1 [R=301,L]
 
   RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html -f
-  RewriteRule ^.+$ %{REQUEST_FILENAME}.html [R=301,L]
+  # Resolve flat HTML files internally; filesystem paths must not become URLs.
+  RewriteRule ^(.+)$ $1.html [END]
 
 </IfModule>
 

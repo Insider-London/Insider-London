@@ -1,0 +1,11 @@
+<h2>Categories</h2>
+<ul>
+  {% assign category_documents = site.category | sort: 'title' %}
+  {% for category_doc in category_documents %}
+    {% assign category_label = category_doc.tags[0] | default: category_doc.title %}
+    {% include category-posts.html name=category_label %}
+    {% if category_posts.size > 0 %}
+      <li><a href="{{ category_doc.url | relative_url }}">{{ category_label | escape }} ({{ category_posts.size }})</a></li>
+    {% endif %}
+  {% endfor %}
+</ul>
