@@ -2,6 +2,7 @@ _site
 Gemfile.lock
 Gemfile
 npm-debug.log
+*.crdownload
 package-lock.json
 package.json
 .sass-cache
