@@ -17,7 +17,7 @@
   var turnstileScript;
 
   function showLayout() {
-    var panel = window.location.hash === '#panel';
+    var panel = window.location.hash !== '#inline';
     section.classList.toggle('enquiry-form--panel', panel);
     for (var i = 0; i < choices.length; i++) {
       if (choices[i].hash === (panel ? '#panel' : '#inline')) {
@@ -199,7 +199,7 @@
 
   form.addEventListener('input', function () {
     if (active && !active.verifying) {
-      finish(active, 'Your details have changed. Select Send enquiry when you’re ready.', false);
+      finish(active, 'Your details have changed. Select Send when you’re ready.', false);
     } else if (!active) {
       status.textContent = '';
       help.hidden = true;

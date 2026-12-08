@@ -1,7 +1,6 @@
-<section class="enquiry-form" data-enquiry-form aria-labelledby="{{ include.id }}-heading">
+<section class="enquiry-form enquiry-form--panel" data-enquiry-form aria-labelledby="{{ include.id }}-heading">
   <div class="enquiry-form__intro">
     <h2 id="{{ include.id }}-heading">Make an enquiry</h2>
-    <p>Tell us about the group visit you’re planning, or ask us about an existing booking.</p>
     {% if include.contact_page %}
       <a class="enquiry-form__email" href="#get-in-touch">Contact us by email or phone</a>
     {% else %}
@@ -9,8 +8,7 @@
     {% endif %}
   </div>
   <form class="enquiry-form__fields" method="dialog">
-    <fieldset disabled aria-labelledby="{{ include.id }}-heading" aria-describedby="{{ include.id }}-required">
-      <p class="enquiry-form__required" id="{{ include.id }}-required">All fields are required unless marked optional.</p>
+    <fieldset disabled aria-labelledby="{{ include.id }}-heading">
       <div class="enquiry-form__identity">
         <div>
           <label for="{{ include.id }}-name">Your name <span>(optional)</span></label>
@@ -40,7 +38,7 @@
         <input id="{{ include.id }}-website" type="text" name="website" autocomplete="off" tabindex="-1">
       </div>
       <div class="enquiry-form__challenge" hidden></div>
-      <button class="enquiry-form__button c-btn c-btn--primary" type="submit">Send enquiry</button>
+      <button class="enquiry-form__button c-btn c-btn--primary" type="submit">Send</button>
       <p class="enquiry-form__status" role="status"></p>
       <p class="enquiry-form__help" hidden>Try again or <a href="mailto:contact@insiderlondon.com">email Insider London</a>.</p>
     </fieldset>
