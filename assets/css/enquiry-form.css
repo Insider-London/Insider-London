@@ -19,8 +19,11 @@
 .enquiry-form__intro .enquiry-form__notice { color: #495971; font-size: 0.9rem; }
 .enquiry-form__email { color: inherit; overflow-wrap: anywhere; text-decoration: underline; }
 .enquiry-form__fields { min-width: 0; }
+.enquiry-form__fields fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 .enquiry-form__fields label { display: block; color: inherit; font-weight: 700; margin-bottom: 0.35rem; }
+.enquiry-form__fields label span { font-size: 0.875em; font-weight: 400; }
 .enquiry-form__fields input,
+.enquiry-form__fields select,
 .enquiry-form__fields textarea {
   display: block;
   box-sizing: border-box;
@@ -33,7 +36,8 @@
   font: inherit;
   line-height: 1.4;
 }
-.enquiry-form__fields input { min-height: 2.75rem; margin-bottom: 1rem; }
+.enquiry-form__fields input,
+.enquiry-form__fields select { min-height: 2.75rem; margin-bottom: 1rem; }
 .enquiry-form__fields textarea { min-height: 7rem; resize: vertical; }
 .enquiry-form__fields .enquiry-form__limit { margin: 0.35rem 0 1.1rem; font-size: 0.875rem; }
 .enquiry-form__button { min-height: 2.75rem; padding: 0.6rem 1.25rem; border: 0; border-radius: 2px; font-weight: 700; }
@@ -69,6 +73,9 @@
   text-decoration: none;
 }
 .enquiry-review nav a[aria-current] { background: #192e51; border-color: #192e51; color: #fff; }
+@media (min-width: 48rem) {
+  .enquiry-form__identity { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+}
 @media (max-width: 42rem) {
   .enquiry-form { display: block; margin-top: 1.25rem; padding-top: 1.25rem; }
   .enquiry-form__intro { margin-bottom: 1.25rem; }

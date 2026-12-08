@@ -36,7 +36,7 @@
       status.textContent = 'Your enquiry is ready. This preview has kept it on this device.';
     }
   });
-  form.querySelector('button').disabled = false;
+  form.querySelector('fieldset').disabled = false;
   updateMessage();
   if (choices.length) {
     window.addEventListener('hashchange', showLayout);

@@ -9,13 +9,33 @@
     {% endif %}
   </div>
   <form class="enquiry-form__fields" method="dialog">
-    <label for="{{ include.id }}-email">Your email</label>
-    <input id="{{ include.id }}-email" type="email" autocomplete="email" required>
-    <label for="{{ include.id }}-message">Your enquiry</label>
-    <textarea id="{{ include.id }}-message" rows="4" maxlength="1000" required aria-describedby="{{ include.id }}-limit"></textarea>
-    <p class="enquiry-form__limit" id="{{ include.id }}-limit">Up to 1,000 characters</p>
-    <button class="enquiry-form__button c-btn c-btn--primary" type="submit" disabled>Check enquiry</button>
-    <p class="enquiry-form__status" role="status"></p>
+    <fieldset disabled aria-labelledby="{{ include.id }}-heading">
+      <div class="enquiry-form__identity">
+        <div>
+          <label for="{{ include.id }}-name">Your name <span>(optional)</span></label>
+          <input id="{{ include.id }}-name" name="name" type="text" autocomplete="name">
+        </div>
+        <div>
+          <label for="{{ include.id }}-email">Your email <span>(required)</span></label>
+          <input id="{{ include.id }}-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <label for="{{ include.id }}-subject">Subject <span>(required)</span></label>
+      <select id="{{ include.id }}-subject" name="subject" required>
+        <option value="" disabled selected>Choose a subject</option>
+        <option>Educational tours</option>
+        <option>Company visits</option>
+        <option>Cultural experiences</option>
+        <option>Online programmes</option>
+        <option>An existing booking</option>
+        <option>Something else</option>
+      </select>
+      <label for="{{ include.id }}-message">Your enquiry <span>(required)</span></label>
+      <textarea id="{{ include.id }}-message" name="message" rows="4" maxlength="1000" required aria-describedby="{{ include.id }}-limit"></textarea>
+      <p class="enquiry-form__limit" id="{{ include.id }}-limit">Up to 1,000 characters</p>
+      <button class="enquiry-form__button c-btn c-btn--primary" type="submit">Check enquiry</button>
+      <p class="enquiry-form__status" role="status"></p>
+    </fieldset>
     <noscript>
       {% if include.contact_page %}
         <p>Please use the <a href="#get-in-touch">contact details below</a> to make an enquiry.</p>
