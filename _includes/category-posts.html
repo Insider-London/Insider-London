@@ -3,7 +3,9 @@
 {% for category_bucket in site.categories %}
   {% assign bucket_name = category_bucket[0] | strip | downcase %}
   {% if bucket_name == category_name %}
-    {% assign category_posts = category_posts | concat: category_bucket[1] %}
+    {% for matching_post in category_bucket[1] %}
+      {% assign category_posts = category_posts | push: matching_post %}
+    {% endfor %}
   {% endif %}
 {% endfor %}
 {% assign category_posts = category_posts | uniq | sort: 'date' | reverse %}
