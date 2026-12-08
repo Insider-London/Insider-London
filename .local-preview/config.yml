@@ -1,3 +1,5 @@
-# Override only the local URL. Development mode omits the analytics script.
+# Local URLs and the review-only layout comparison. Development mode omits analytics.
 url: http://127.0.0.1:4000
 baseurl: ""
+include:
+  - _enquiry-preview

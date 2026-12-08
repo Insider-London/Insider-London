@@ -14,11 +14,11 @@
       <div class="enquiry-form__identity">
         <div>
           <label for="{{ include.id }}-name">Your name <span>(optional)</span></label>
-          <input id="{{ include.id }}-name" name="name" type="text" autocomplete="name">
+          <input id="{{ include.id }}-name" name="name" type="text" autocomplete="name" maxlength="100">
         </div>
         <div>
           <label for="{{ include.id }}-email">Email address</label>
-          <input id="{{ include.id }}-email" name="email" type="email" autocomplete="email" required>
+          <input id="{{ include.id }}-email" name="email" type="email" autocomplete="email" maxlength="254" required>
         </div>
       </div>
       <label for="{{ include.id }}-subject">Subject</label>

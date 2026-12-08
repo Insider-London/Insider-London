@@ -28,6 +28,22 @@ On `preview/enquiry-form`, run this from the checkout to rebuild the site and se
 docker compose -p insider-london-enquiry -f .local-preview/enquiry.compose.yml up --build --force-recreate -d
 ```
 
-Open <http://127.0.0.1:4012/contact-us/>. The preview keeps the enquiry fields in the browser. After the visitor presses **Send enquiry**, the same-origin endpoint at `/api/enquiry-check` checks the Turnstile token and spam-trap field. Cloudflare test keys exercise the verification flow in Docker and on the dedicated review link. No email is sent.
+Open <http://127.0.0.1:4012/contact-us/>. Docker runs the same PHP handler as the website. A successful test enquiry is captured as an `.eml` in `/tmp/enquiry-preview-mail` inside the `web` container. Recreating that container clears the test inbox. The Compose configuration enables Cloudflare's test challenge only for this local setup.
 
-The Netlify review uses the adapter in `.local-preview/netlify-functions`. It must be deployed with the static files for the shared form to work. Before enabling real enquiries on Siteleaf’s publishing host, provide a same-origin submission handler that verifies a live token before delivery, configure the real site and secret keys on the server, and test delivery to the agreed inbox.
+The shareable Netlify preview uses the separate `.local-preview/netlify-functions` adapter. Its packaged HTML marks the form with `data-enquiry-preview="true"` and `data-enquiry-endpoint="/api/enquiry-check"`. It checks the CAPTCHA and spam trap and keeps the visitor's name, email, subject and message in their browser.
+
+## Enable enquiries on the website host
+
+Siteleaf publishes the form and `enquiry/submit.php` together. The visitor submits to that PHP file on the website's own domain. The host needs PHP 8.1 or later with cURL, HTTPS, and a working PHP mail transport. Use Insider London's own Turnstile widget, registered to the exact public website hostname.
+
+Configure these settings on the host, either as environment variables or in `insider-enquiry.php` one directory **above** the website's document root. If using a PHP settings file, return an associative array with the following keys. Keep it outside the Siteleaf repository and public files.
+
+| Setting | Value |
+| --- | --- |
+| `ENQUIRY_HOSTNAME` | The canonical website hostname visitors use, without a scheme or path. |
+| `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` | The company's live Turnstile key pair. Only the site key goes to the browser. |
+| `ENQUIRY_STATE_DIR` | An absolute path outside the public website for rate-limit counters. Give the PHP user ownership and owner-only permissions (`0700`), or let PHP create it under a writable private parent. |
+| `ENQUIRY_FROM` | A sender the website's mail service is authorised to use. The default is `website@insiderlondon.com`. |
+| `ENQUIRY_RECIPIENT` | The team inbox for enquiries. The default is the site's published address, `contact@insiderlondon.com`. |
+
+After publishing with approval, submit one agreed test enquiry, confirm it reaches the team inbox and check that **Reply** addresses the visitor. PHP reports when the mail service accepts the message. Inbox receipt needs that final check.

@@ -11,7 +11,8 @@
   var challenge = form.querySelector('.enquiry-form__challenge');
   var submit = form.querySelector('button[type="submit"]');
   var choices = document.querySelectorAll('.enquiry-review nav a');
-  var endpoint = '/api/enquiry-check';
+  var previewOnly = section.getAttribute('data-enquiry-preview') === 'true';
+  var endpoint = section.getAttribute('data-enquiry-endpoint') || '/enquiry/submit.php';
   var active = null;
   var turnstileScript;
 
@@ -68,6 +69,7 @@
     check.controller.abort();
     if (check.widget != null) window.turnstile.remove(check.widget);
     challenge.hidden = true;
+    if (!previewOnly && check.verifying) lockDetails(false);
     submit.disabled = false;
     status.textContent = text;
     help.hidden = !showHelp;
@@ -76,17 +78,46 @@
   function deadline(check, milliseconds) {
     clearTimeout(check.timer);
     check.timer = setTimeout(function () {
-      finish(check, 'The security check timed out.', true);
+      var text = check.verifying && !previewOnly
+        ? 'We couldn’t confirm whether your enquiry was sent. Your details are still here.'
+        : 'The security check timed out.';
+      finish(check, text, true);
     }, milliseconds);
+  }
+
+  function lockDetails(locked) {
+    form.elements.namedItem('name').readOnly = locked;
+    form.elements.email.readOnly = locked;
+    form.elements.subject.disabled = locked;
+    message.readOnly = locked;
+  }
+
+  function failureMessage(error) {
+    if (error === 'fields') return 'Please check your contact details and message.';
+    if (error === 'rate_limited') return 'Too many attempts. Please wait a few minutes before trying again.';
+    if (error === 'invalid') return 'We couldn’t verify the security check.';
+    if (error === 'delivery') return 'The website couldn’t send your enquiry. Your details are still here.';
+    return 'The enquiry service is unavailable. Your details are still here.';
   }
 
   async function verifyToken(check, token) {
     if (active !== check || check.verifying) return;
+    if (!form.reportValidity()) {
+      finish(check, 'Please review the highlighted field.', false);
+      return;
+    }
+    var payload = {token: token, website: form.elements.website.value};
+    if (!previewOnly) {
+      payload.name = form.elements.namedItem('name').value.trim();
+      payload.email = form.elements.email.value.trim();
+      payload.subject = form.elements.subject.value;
+      payload.message = message.value;
+      lockDetails(true);
+    }
     check.verifying = true;
-    status.textContent = 'Verifying the security check…';
+    status.textContent = previewOnly ? 'Verifying the security check…' : 'Sending your enquiry…';
     deadline(check, 20000);
     try {
-      // The preview verifies the challenge only. Visitor contact details stay in the form.
       var response = await fetch(endpoint, {
         method: 'POST',
         mode: 'same-origin',
@@ -94,13 +125,29 @@
         redirect: 'error',
         signal: check.controller.signal,
         headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify({token: token, website: form.elements.website.value})
+        body: JSON.stringify(payload)
       });
-      var result = response.ok && await response.json();
-      if (!result || result.ok !== true || result.mode !== check.mode) throw new Error('Check failed');
-      finish(check, 'This is a preview. Your enquiry hasn’t been sent.', false);
+      var result = await response.json();
+      if (active !== check) return;
+      if (!response.ok || !result || result.ok !== true) {
+        finish(check, failureMessage(result && result.error), true);
+        return;
+      }
+      if (result.mode !== check.mode) throw new Error('Unexpected verification mode');
+      if (previewOnly) {
+        finish(check, 'This is a preview. Your enquiry hasn’t been sent.', false);
+        return;
+      }
+      if (result.delivered !== true) throw new Error('Delivery unconfirmed');
+      form.reset();
+      updateMessage();
+      var confirmation = check.mode === 'test'
+        ? 'Thank you. Your test enquiry was captured in the local preview.'
+        : 'Thank you. Your enquiry has been submitted.';
+      finish(check, confirmation, false);
     } catch (error) {
-      finish(check, 'We couldn’t verify the security check.', true);
+      var text = previewOnly ? 'We couldn’t verify the security check.' : 'We couldn’t confirm whether your enquiry was sent. Your details are still here.';
+      finish(check, text, true);
     }
   }
 
@@ -151,7 +198,9 @@
   }
 
   form.addEventListener('input', function () {
-    if (!active) {
+    if (active && !active.verifying) {
+      finish(active, 'Your details have changed. Select Send enquiry when you’re ready.', false);
+    } else if (!active) {
       status.textContent = '';
       help.hidden = true;
     }
@@ -161,6 +210,12 @@
     event.preventDefault();
     updateMessage();
     if (active || !form.reportValidity()) return;
+    // The shared review endpoint must never receive the visitor's enquiry.
+    if (endpoint !== (previewOnly ? '/api/enquiry-check' : '/enquiry/submit.php')) {
+      status.textContent = 'The enquiry service is unavailable.';
+      help.hidden = false;
+      return;
+    }
     if (!window.fetch || !window.AbortController) {
       status.textContent = 'The security check is unavailable in this browser.';
       help.hidden = false;

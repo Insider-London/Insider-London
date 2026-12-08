@@ -1,28 +1,15 @@
 const TEST_SITE_KEY = "1x00000000000000000000AA";
 const TEST_SECRET_KEY = "1x0000000000000000000000000000000AA";
-const REVIEW_HOST = "enquiry-form--insider-london-review.netlify.app";
-const LOOPBACK = new Set(["127.0.0.1", "localhost", "[::1]"]);
+const REVIEW_ORIGIN = "https://enquiry-form--insider-london-review.netlify.app";
+const REVIEW_SITE_ID = "3ad90a98-b673-489b-b09d-f20c8892ddd0";
 const MAX_BODY_BYTES = 4096;
 const TOO_LARGE = Symbol("request body too large");
 
-export function json(status, data, headers = {}) {
+function json(status, data, headers = {}) {
   return Response.json(data, {
     status,
     headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", ...headers }
   });
-}
-
-function settings(hostname, env, allowLoopback) {
-  if (env.ENQUIRY_TEST_MODE === "1" &&
-      (hostname === REVIEW_HOST || (allowLoopback && LOOPBACK.has(hostname)))) {
-    return { mode: "test", sitekey: TEST_SITE_KEY, secret: TEST_SECRET_KEY };
-  }
-  const { ENQUIRY_HOSTNAME: host, TURNSTILE_SITE_KEY: sitekey, TURNSTILE_SECRET_KEY: secret } = env;
-  const dummyKey = /^[123]x0{15,}[A-Z]{2}$/i;
-  if (host !== hostname || !sitekey || !secret || dummyKey.test(sitekey) || dummyKey.test(secret)) {
-    return null;
-  }
-  return { mode: "live", sitekey, secret };
 }
 
 async function readFields(request) {
@@ -48,16 +35,15 @@ async function readFields(request) {
 }
 
 // This preview verifies an interaction only. It does not receive or deliver an enquiry.
-export async function verifyEnquiry(request, env, { allowLoopback = false, fetchImpl = fetch } = {}) {
+export async function verifyEnquiry(request, siteId, fetchImpl = fetch) {
   const url = new URL(request.url);
   const fail = (status, error, headers) => json(status, { ok: false, error }, headers);
+  if (url.origin !== REVIEW_ORIGIN || siteId !== REVIEW_SITE_ID) return fail(503, "unavailable");
   if (url.pathname !== "/api/enquiry-check" || url.search) return fail(404, "not_found");
   if (request.method !== "GET" && request.method !== "POST") {
     return fail(405, "method", { Allow: "GET, POST" });
   }
-  const config = settings(url.hostname, env, allowLoopback);
-  if (!config) return fail(503, "unavailable");
-  if (request.method === "GET") return json(200, { ok: true, mode: config.mode, sitekey: config.sitekey });
+  if (request.method === "GET") return json(200, { ok: true, mode: "test", sitekey: TEST_SITE_KEY });
   if (request.headers.get("Origin") !== url.origin) return fail(403, "invalid");
   if (request.headers.get("Content-Type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
     return fail(415, "invalid");
@@ -73,20 +59,15 @@ export async function verifyEnquiry(request, env, { allowLoopback = false, fetch
   try {
     const verification = await fetchImpl("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
       method: "POST",
-      body: new URLSearchParams({ secret: config.secret, response: fields.token }),
+      body: new URLSearchParams({ secret: TEST_SECRET_KEY, response: fields.token }),
       redirect: "error",
       signal: AbortSignal.timeout(7000)
     });
     if (!verification.ok) return fail(503, "unavailable");
     const verdict = await verification.json();
-    if (verdict.success !== true) return fail(403, "invalid");
-    if (config.mode === "test") {
-      // Cloudflare's documented test keys yield example.com and omit the action.
-      if (verdict.hostname !== "example.com") return fail(403, "invalid");
-    } else if (verdict.hostname !== url.hostname || verdict.action !== "enquiry") {
-      return fail(403, "invalid");
-    }
-    return json(200, { ok: true, mode: config.mode });
+    // Cloudflare's documented test keys yield example.com and omit the action.
+    if (verdict.success !== true || verdict.hostname !== "example.com") return fail(403, "invalid");
+    return json(200, { ok: true, mode: "test" });
   } catch {
     return fail(503, "unavailable");
   }

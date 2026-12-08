@@ -6,25 +6,35 @@ services:
     command: ["bundle", "exec", "jekyll", "build", "--source", "/site", "--destination", "/preview/site", "--config", "/site/_config.yml,/opt/preview/config.yml"]
     volumes:
       - ..:/site:ro
+      - ./config.yml:/opt/preview/config.yml:ro
       - output:/preview
   web:
-    image: node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+    image: php:8.4-cli-bookworm@sha256:93a0fed307238c5645ccff9d4b87625bd5b96fdfa987e243dab531fd6140bac8
     network_mode: bridge
     depends_on:
       build:
         condition: service_completed_successfully
-    command: ["node", "/app/enquiry-server.mjs"]
-    user: node
+    command:
+      - php
+      - -d
+      - "sendmail_path=/usr/local/bin/php /opt/preview/capture-enquiry-mail.php"
+      - -d
+      - display_errors=0
+      - -S
+      - 0.0.0.0:4012
+      - -t
+      - /preview/site
+    user: www-data
     read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,mode=1777
     ports:
       - "127.0.0.1:4012:4012"
     environment:
-      PORT: "4012"
-      ENQUIRY_BIND: "0.0.0.0"
-      ENQUIRY_PUBLIC_DIR: /preview/site
       ENQUIRY_TEST_MODE: "1"
+      ENQUIRY_STATE_DIR: /tmp/insider-enquiry-state
     volumes:
-      - .:/app:ro
+      - ./capture-enquiry-mail.php:/opt/preview/capture-enquiry-mail.php:ro
       - output:/preview:ro
 volumes:
   output:
