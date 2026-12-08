@@ -24,7 +24,7 @@ excerpt_separator: "<!--read-->"
 
 ![pexels-ágoston-fung-2227942.jpg](/uploads/pexels-%C3%A1goston-fung-2227942.jpg)
 
-In the heart of China's economic powerhouse, Insider London proudly presents an updated and enriched [Shanghai Programme](https://insiderlondon.com/asia/shanghai/immersive-programme/) for 2024. Much more than a mere study abroad experience, this in-depth immersive journey goes beyond the conventional, allowing students to absorb the diverse facets of Chinese culture, language, and business dynamics.
+In the heart of China's economic powerhouse, Insider London proudly presents an updated and enriched [Shanghai Programme](/asia/china/immersive-programme/) for 2024. Much more than a mere study abroad experience, this in-depth immersive journey goes beyond the conventional, allowing students to absorb the diverse facets of Chinese culture, language, and business dynamics.
 
 <!--read-->
 
@@ -35,7 +35,7 @@ Our Shanghai Program is meticulously designed to provide a comprehensive underst
 
 #### Standout Features Redefining Learning
 
-What sets our programme apart is its commitment to diverse teaching methodologies and an emphasis on experiential learning. Small class sizes ensure a high-quality educational experience where each student receives personalised attention, making learning Mandarin more practical and applicable. Our [corporate visits](https://insiderlondon.com/asia/shanghai/company-visits/) don't just observe but immerse students in the intricacies of the Chinese business environment, facilitating interaction with industry experts and broadening perspectives.
+What sets our programme apart is its commitment to diverse teaching methodologies and an emphasis on experiential learning. Small class sizes ensure a high-quality educational experience where each student receives personalised attention, making learning Mandarin more practical and applicable. Our [corporate visits](/asia/china/company-visits/) don't just observe but immerse students in the intricacies of the Chinese business environment, facilitating interaction with industry experts and broadening perspectives.
 
 At the core of our **Shanghai Programme** is a digitally proficient project team with twelve years of experience managing international exchange programmes. Our experienced instructors qualified to teach Chinese to foreigners, bring their expertise to the fore, ensuring students receive high-quality education.
 

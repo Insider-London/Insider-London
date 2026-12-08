@@ -48,6 +48,6 @@ The contribution of JPX towards economic recovery is unmatched. It creates confi
 
 The Bank of Japan and the Japan Exchange Group are integral to Japan's economic growth and stability. Through monetary control, response to crises, and initiatives to enhance corporate value, these institutions play a pivotal role in shaping Japan's economic future. 
 
-Our bespoke [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/) offers participants an immersive experience in the vibrant business landscape of Tokyo. From corporate visits to the Bank of Japan and the Japan Exchange Group to cultural experiences that showcase the rich history and traditions of Japan, our programme provides a comprehensive understanding of Japan's economic and cultural fabric. 
+Our bespoke [Tokyo Programme](/asia/japan/) offers participants an immersive experience in the vibrant business landscape of Tokyo. From corporate visits to the Bank of Japan and the Japan Exchange Group to cultural experiences that showcase the rich history and traditions of Japan, our programme provides a comprehensive understanding of Japan's economic and cultural fabric.
 
 *Connect with us via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) and let us tailor an exclusive and authentic package that combines business insights, cultural exploration, and educational experiences in the vibrant city of Tokyo*

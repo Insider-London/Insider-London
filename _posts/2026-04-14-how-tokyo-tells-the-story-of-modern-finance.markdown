@@ -33,7 +33,7 @@ description: 'Explore Tokyo’s financial evolution from Nihonbashi to the Tokyo
 
 This week, we explore how Tokyo tells the story of modern finance through a sequence of places that reveal how money, markets and systems evolved.
 
-As part of our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), this experience combines a financial walking tour through Nihonbashi with a visit to the Tokyo Stock Exchange, offering students a layered understanding of how Japan built its financial system.
+As part of our [Tokyo Programme](/asia/japan/), this experience combines a financial walking tour through Nihonbashi with a visit to the Tokyo Stock Exchange, offering students a layered understanding of how Japan built its financial system.
 
 #### From Rice to Central Banking
 
@@ -79,4 +79,4 @@ It is a market shaped by:
 - deep cultural influences on commerce  
 - and a balance between tradition and innovation  
 
-*This finance-focused experience is part of our wider [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), where we connect students with the systems behind global cities — from financial institutions to universities and industry. To find out more or to include this experience in your programme, contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com).*
+*This finance-focused experience is part of our wider [Tokyo Programme](/asia/japan/), where we connect students with the systems behind global cities — from financial institutions to universities and industry. To find out more or to include this experience in your programme, contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com).*

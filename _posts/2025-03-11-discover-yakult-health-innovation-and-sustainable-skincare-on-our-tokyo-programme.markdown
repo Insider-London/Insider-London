@@ -42,4 +42,4 @@ This visit is perfect for business, marketing, engineering, and supply chain man
 
 Our partnership with Yakult is an important part of Insider London’s Tokyo Programme. This programme is designed to give you real-world insights that bridge what you learn in class with how things work in the industry. If you’re interested in health, sustainability, or innovation, this programme is a chance to learn from one of the leading brands in the field.
 
-*For more details about our Tokyo Programme and to book your visit, please contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com) or visit our [Tokyo Programme page](https://www.insiderlondon.com/asia/tokyo/).*
+*For more details about our Tokyo Programme and to book your visit, please contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com) or visit our [Tokyo Programme page](/asia/japan/).*

@@ -36,6 +36,6 @@ Due out in October, this is billed as another high-octane blockbuster, but confi
 
 <span style="color: #2d3039;">Anyone wanting to film or take photographs on the Tube must ask permission in advance from the London Underground Film Office. </span>Film-makers are asked to submit an application form  along with a script or synopsis.  The location manager and director then take a look at the location to decide whether it would make a suitable set for filming. Further information about filming on the Tube is available on the [TfL](https://www.tfl.gov.uk/info-for/media/filming-opportunities/filming-on-the-tube "TfL") website.
 
-You can discover more about the hidden corners of the Tube on a [London Underground Tube Tour. ](/london/educational-tours/london-underground-and-tube-tour/ "London Underground Tube Tour")
+You can discover more about the hidden corners of the Tube on a [London Underground Tube Tour. ](/london/educational-tours/london-underground-tours/ "London Underground Tube Tour")
 
 &nbsp;

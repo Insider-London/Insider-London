@@ -20,7 +20,7 @@ description: 'By partnering with COPACK, Insider London offers participants a un
 
 ![pexels-kltdinusha-20765361.jpg](/uploads/pexels-kltdinusha-20765361.jpg)
 
-We are thrilled to announce our newest partnership with [Nippon Copack Inc.](https://www.copack.co.jp/en/about/concept?language_settings=OK_INbESlrHVC#), a leading company redefining the world of branding, design, and sustainable packaging solutions. As part of our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), we are offering an exclusive opportunity to explore COPACK’s innovative approach to sustainability and cutting-edge design concepts, giving visitors a first-hand experience of how Japan’s forward-thinking companies are shaping the future of branding and packaging.
+We are thrilled to announce our newest partnership with [Nippon Copack Inc.](https://www.copack.co.jp/en/about/concept?language_settings=OK_INbESlrHVC#), a leading company redefining the world of branding, design, and sustainable packaging solutions. As part of our [Tokyo Programme](/asia/japan/), we are offering an exclusive opportunity to explore COPACK’s innovative approach to sustainability and cutting-edge design concepts, giving visitors a first-hand experience of how Japan’s forward-thinking companies are shaping the future of branding and packaging.
 
 #### **Company History and Vision**  
 Copack was founded in 1951 in Tokyo’s Yanagibashi district and began its journey by focusing on the production of packaging materials, particularly cardboard and hangers. Over the decades, the company has continuously adapted to the evolving demands of the consumer market, particularly in the retail and fashion industries. Copack early innovations in hanger recycling began when the current CEO, Kensou Saito, was struck by the large volumes of discarded hangers and committed to developing a recycling initiative. This effort was groundbreaking for the industry and marked the beginning of COPACK’s venture into environmental sustainability.
@@ -67,4 +67,4 @@ By partnering with COPACK, Insider London offers participants a unique opportuni
 Brands around the world are under increasing pressure to reduce their environmental footprint while standing out in competitive markets. COPACK offers a masterclass in balancing these demands, demonstrating how design can be both striking and sustainable. 
 
 *For professionals and students interested in branding, design, or sustainability, this visit is a chance to see how theory transforms into practice in one of Japan’s most creative companies
-For more information about our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), email us at [contact@insiderlondon.com](mailto:contact@insderlondon.com).*
+For more information about our [Tokyo Programme](/asia/japan/), email us at [contact@insiderlondon.com](mailto:contact@insderlondon.com).*

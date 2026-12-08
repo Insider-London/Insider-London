@@ -39,7 +39,7 @@ At Insider London, we understand that every student’s interests and aspiration
 For those eager to master Mandarin and gain deeper insights into Chinese culture, this programme offers intensive language courses combined with immersive cultural experiences. Learn Mandarin from expert instructors and practise your skills in real-life settings as you explore Shanghai’s iconic landmarks, bustling markets, and vibrant neighbourhoods. From traditional tea ceremonies to calligraphy workshops, you’ll develop a rich understanding of Chinese heritage while enhancing your language skills.
 
 #### **2. Business Management**
-Shanghai is home to countless multinational corporations and start-ups, making it a prime location for gaining insights into global business practices. This programme includes lectures and workshops led by experienced professionals, [company visits](https://www.insiderlondon.com/asia/shanghai/company-visits/) to some of China’s most influential businesses—such as Tesla Giga Experience Center Shanghai and Coca-Cola factory—and networking opportunities with industry leaders. Whether you’re studying business, marketing, or economics, this tailored experience will equip you with the knowledge and skills needed to thrive in today’s global economy.
+Shanghai is home to countless multinational corporations and start-ups, making it a prime location for gaining insights into global business practices. This programme includes lectures and workshops led by experienced professionals, [company visits](/asia/china/company-visits/) to some of China’s most influential businesses—such as Tesla Giga Experience Center Shanghai and Coca-Cola factory—and networking opportunities with industry leaders. Whether you’re studying business, marketing, or economics, this tailored experience will equip you with the knowledge and skills needed to thrive in today’s global economy.
 
 #### **3. Chemistry and Engineering Programmes**
 For students pursuing STEM disciplines, ECUST’s exceptional reputation in chemistry and engineering provides an unparalleled opportunity to enhance your academic expertise. Participants can engage in hands-on lab work, collaborate with leading researchers, and explore innovative projects in one of China’s most advanced scientific environments. Whether your focus is sustainable energy, chemical engineering, or materials science, you’ll gain valuable insights and experience to propel your academic and professional journey.
@@ -53,12 +53,12 @@ Our Shanghai Programme stands out for its unique combination of academic rigour,
 - **Official Partnership with ECUST:** Gain access to one of China’s top universities and its world-class facilities.
 - **Customisable Options:** Tailor your programme to suit your academic and career goals, with options ranging from language immersion to STEM specialisations.
 - **Comprehensive Support:** From pre-departure planning to on-the-ground assistance in Shanghai, our team is here to ensure a seamless and enriching experience.
-- **Cultural and Professional Insights:** Develop a deeper understanding of Chinese culture and business practices through hands-on experiences and expert-led sessions. Explore more [cultural experiences](https://www.insiderlondon.com/asia/shanghai/cultural-experiences/).
+- **Cultural and Professional Insights:** Develop a deeper understanding of Chinese culture and business practices through hands-on experiences and expert-led sessions. Explore more [cultural experiences](/asia/china/cultural-experiences/).
 
 ### **Join Us in Shanghai**
 
 Whether you’re looking to enhance your language skills, expand your academic knowledge, or gain invaluable international experience, the Shanghai Programme at ECUST offers a unique opportunity to achieve your goals while immersing yourself in one of the world’s most exciting cities.
 
-Take the next step in your educational journey and discover the transformative power of studying in Shanghai. Learn more about our Shanghai Programme and start your application today at [Insider London](https://insiderlondon.com/asia/shanghai/immersive-programme).
+Take the next step in your educational journey and discover the transformative power of studying in Shanghai. Learn more about our Shanghai Programme and start your application today at [Insider London](/asia/china/immersive-programme/).
 
 

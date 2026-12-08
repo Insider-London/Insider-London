@@ -14,7 +14,12 @@ layout: compress
 
     {% include header.html %}
 
+    {% if jekyll.environment == 'development' %}
+      {% comment %}The legacy WordPress uploads are kept on the live host, outside the Jekyll build.{% endcomment %}
+      {{ content | replace: '="/wp-content/uploads/', '="https://www.insiderlondon.com/wp-content/uploads/' }}
+    {% else %}
       {{ content }}
+    {% endif %}
 
     {% include footer.html %}
 

@@ -23,7 +23,7 @@ excerpt_separator: "<!--read-->"
 
 ![Clemson at Sankei News outside](/uploads/Clemson@Sankei_outside.JPG)
 
-Recently, as part of Insider London’s [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), students from **Clemson University** had an exclusive opportunity to visit the [Sankei News](https://www.sankei.com/) offices. The visit included a detailed presentation, a candid Q&A session with senior editors and journalists, and a behind-the-scenes tour of the editorial department. To capture the breadth of their experience, our team developed a comprehensive questionnaire that covers key facets of modern journalism and media operations in Japan.
+Recently, as part of Insider London’s [Tokyo Programme](/asia/japan/), students from **Clemson University** had an exclusive opportunity to visit the [Sankei News](https://www.sankei.com/) offices. The visit included a detailed presentation, a candid Q&A session with senior editors and journalists, and a behind-the-scenes tour of the editorial department. To capture the breadth of their experience, our team developed a comprehensive questionnaire that covers key facets of modern journalism and media operations in Japan.
 
 <!--read-->
 
@@ -55,4 +55,4 @@ To mark the occasion, Sankei News printed a special bulletin summarising the vis
 
 This company visit to Sankei News provided students with a unique window into the challenges and innovations of Japanese journalism. Through engaging discussions and firsthand observations, the students left with a deeper understanding of how a leading newspaper navigates the complexities of modern media.
 
-*For more information about our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/) and to book your visit, please contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com) or visit our [company visits page](https://www.insiderlondon.com/london/company-visits/).*
+*For more information about our [Tokyo Programme](/asia/japan/) and to book your visit, please contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com) or visit our [company visits page](https://www.insiderlondon.com/london/company-visits/).*

@@ -21,6 +21,6 @@ For all **walking tours**:
 
 For our **company visits**, capacity is now reduced to a maximum of 30 guests, with arranged seating to ensure social distancing is possible in the office environment. Hand sanitiser and face masks will be offered to all guests upon entry.
 
-We maintain our commitment to providing groups from around the world with the best industry insight. As an alternative, we will continue to run online programmes to connect the worlds of business, education and innovation. Come and find out how businesses are pivoting in a post-Covid landscape with our [online company sessions](https://www.insiderlondon.com/online-education/online-company-visits/) and [company projects](https://www.insiderlondon.com/online-education/virtual-internships/) for group booking.
+We maintain our commitment to providing groups from around the world with the best industry insight. As an alternative, we will continue to run online programmes to connect the worlds of business, education and innovation. Come and find out how businesses are pivoting in a post-Covid landscape with our [online company sessions](https://www.insiderlondon.com/online-education/online-company-visits/) and [company projects](/online-education/company-projects/) for group booking.
 
 *If you have any questions about our safeguarding strategy or educational programmes, please don’t hesitate to get in touch via [contact@insiderlondon.com](mailto:contact@insiderlondon.com)*

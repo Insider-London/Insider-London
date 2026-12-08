@@ -34,7 +34,7 @@ tags:
 
 ![Aragon-Favorites-Zeeshan-Mallick-45.jpeg](/uploads/Aragon-Favorites-Zeeshan-Mallick-45.jpeg)
 
-Founded by Zeeshan Mallick, [Master Collective](MasterCollective.ai) is developing an AI-driven approach to investor matching and venture networking. Rather than relying on broad outreach and traditional networking, the platform focuses on precision, intent, and data-driven alignment between founders and investors.
+Founded by Zeeshan Mallick, [Master Collective](https://mastercollective.ai/) is developing an AI-driven approach to investor matching and venture networking. Rather than relying on broad outreach and traditional networking, the platform focuses on precision, intent, and data-driven alignment between founders and investors.
 
 In this Q&A, Zeeshan discusses why traditional fundraising models are increasingly inefficient, how AI could transform Due Diligence and deal sourcing, and why the future of venture networking may look very different from today’s pitch-deck culture.
 

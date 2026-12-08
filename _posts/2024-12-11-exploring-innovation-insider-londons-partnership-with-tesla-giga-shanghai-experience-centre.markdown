@@ -19,7 +19,7 @@ description: We are thrilled to announce the expansion of our Shanghai Programme
 
 ![tesla giga factory](/uploads/tesla.jpg)
 
-We are thrilled to announce the expansion of our [Shanghai Programme](https://www.insiderlondon.com/asia/shanghai/) through an exclusive partnership with **Tesla Giga Experience Center Shanghai**, offering a unique opportunity to immerse themselves in one of the most groundbreaking industries in the world. 
+We are thrilled to announce the expansion of our [Shanghai Programme](/asia/china/) through an exclusive partnership with **Tesla Giga Experience Center Shanghai**, offering a unique opportunity to immerse themselves in one of the most groundbreaking industries in the world.
 
 **An Unforgettable Visit**
 
@@ -34,4 +34,4 @@ A standout feature of the visit is a lecture from Tesla experts on robotics, art
 This visit is more than just an educational experience; it’s a profound opportunity to grasp the dynamic intersection of technology, sustainability, and innovation. Immersed in Tesla’s manufacturing excellence, advanced research, and commitment to clean energy solutions, visitors gain invaluable insights into the future of global industry and develop a deep appreciation for the transformative power of sustainable technologies
 
 
-*This visit is a cornerstone of Insider London’s [Shanghai Programme](https://www.insiderlondon.com/asia/shanghai/immersive-programme/), dedicated to offering students extraordinary opportunities to learn directly from global leaders in business and innovation. For more information about this exciting programme or to reserve your spot, [contact](mailto:contact@insiderlondon.com) us today. Don’t miss your chance to explore the cutting-edge world of Tesla and broaden your understanding of the future of sustainable technology.*
+*This visit is a cornerstone of Insider London’s [Shanghai Programme](/asia/china/immersive-programme/), dedicated to offering students extraordinary opportunities to learn directly from global leaders in business and innovation. For more information about this exciting programme or to reserve your spot, [contact](mailto:contact@insiderlondon.com) us today. Don’t miss your chance to explore the cutting-edge world of Tesla and broaden your understanding of the future of sustainable technology.*

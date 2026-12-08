@@ -15,7 +15,7 @@ A guide to pubs in the capital city; discover unusual facts and secrets about so
 
 London is well known for its traditional pubs and beer taverns. If you are fanatical about history or just love a good story, we’ve put together a list of the most unusual and historical pubs in London. We have included some quirky and interesting facts that even born and bred Londoners might not know. Here are our insider secrets that will leave you wishing that you were already at the pub…
 
-<p><img src="{{ site.baseurl }}/images/HOD-770x513.JPG" alt="A group of people enjoying the Insider London pub tour!" /></p>
+<p><img src="{{ site.baseurl }}/uploads/HOD-770x513.JPG" alt="A group of people enjoying the Insider London pub tour!" /></p>
 
 
 **The Lamb and Flag**

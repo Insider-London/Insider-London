@@ -35,6 +35,6 @@ Our Tokyo tour offers you a chance to visit some of the iconic landmarks of the 
 Tokyo is not just a city; it's a global learning centre. Insider London can organise exchange programs with some of Asia's most prestigious universities, including [Waseda University](https://www.waseda.jp/top/en/) and the [University of Tokyo](https://www.u-tokyo.ac.jp/en/). Immerse yourself in a rich academic environment while exploring the Land of the Rising Sun. You will also enjoy some of the best cuisine, entertainment and nightlife that Tokyo has to offer, from sushi to karaoke, from temples to skyscrapers. You will never run out of things to do and see in this amazing city.
 
 
-*Discover the fantastic opportunities we have to offer your group with our [Tokyo programme](https://www.insiderlondon.com/asia/tokyo/). Connect with us via <a href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a> and let us tailor an exclusive and authentic package that combines business insights, cultural exploration, and educational experiences in the vibrant city of Tokyo.*
+*Discover the fantastic opportunities we have to offer your group with our [Tokyo programme](/asia/japan/). Connect with us via <a href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a> and let us tailor an exclusive and authentic package that combines business insights, cultural exploration, and educational experiences in the vibrant city of Tokyo.*
 
 

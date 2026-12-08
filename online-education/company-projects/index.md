@@ -32,7 +32,7 @@ Students on this project:
 
 * Work in teams and pitch their proposed technical solution for feedback from the CEO
 
-*Get in contact now via [contact@insiderlondon.com](mailto@contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
+*Get in contact now via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
 
 
 ### Company Project with an Innovative Hedge Fund
@@ -48,7 +48,7 @@ Student groups on this project:
 
 * Work in teams and present, with live feedback from the hedge fund CEO
 
-*Get in contact now via [contact@insiderlondon.com](mailto@contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
+*Get in contact now via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
 
 ![2nd web content.jpg](/uploads/2nd%20web%20content.jpg)
 
@@ -64,7 +64,7 @@ Students on this project:
 
 * Work in teams, present and pitch with live feedback from the agency CEO
 
-*Get in contact now via [contact@insiderlondon.com](mailto@contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
+*Get in contact now via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
 
 ### Company Project with Intelak – Start-Up Accelerator
 Student groups on this project:
@@ -78,4 +78,4 @@ Student groups on this project:
 
 * Work in teams and pitch their idea, receiving live feedback from the Intelak manager
 
-*Get in contact now via [contact@insiderlondon.com](mailto@contact@insiderlondon.com) to discuss the perfect Company Project for your group.*
+*Get in contact now via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to discuss the perfect Company Project for your group.*

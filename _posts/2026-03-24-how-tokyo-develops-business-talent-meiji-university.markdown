@@ -26,7 +26,7 @@ description: Explore how Meiji University evolved from a 19th-century law school
 
 ![Meiji University](/uploads/IMG-20260323-WA0001.jpg)
 
-This week, we're exploring [Meiji University](https://www.meiji.ac.jp/cip/english/), one of Tokyo’s most established and forward-thinking institutions, with which we have partnered as part of our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/), with a particular focus on its business and MBA programmes. 
+This week, we're exploring [Meiji University](https://www.meiji.ac.jp/cip/english/), one of Tokyo’s most established and forward-thinking institutions, with which we have partnered as part of our [Tokyo Programme](/asia/japan/), with a particular focus on its business and MBA programmes.
 
 #### Built for Change, Not Just Tradition
 
@@ -60,6 +60,6 @@ Meiji University offers more than a standard campus visit. It provides insight i
 
 For students interested in business, entrepreneurship, or global markets, it also offers a practical perspective on how Japanese companies operate, how talent is developed, and how universities support that ecosystem.
 
-Our [Tokyo Programme](https://www.insiderlondon.com/asia/tokyo/) includes the opportunity to visit Meiji University as part of a broader exploration of business, innovation, and education in Japan.
+Our [Tokyo Programme](/asia/japan/) includes the opportunity to visit Meiji University as part of a broader exploration of business, innovation, and education in Japan.
 
 *To find out more or to include Meiji University in your itinerary, contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com).*

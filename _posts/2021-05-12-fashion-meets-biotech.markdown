@@ -27,4 +27,4 @@ Post Carbon Lab is not alone in recognising the amazing potential of cyanobacter
 
 *Interested in the amazing power of biotechnology to disrupt traditional business sectors?* 
 
-*Insider London is proud to partner with Entocycle for [Company Visits and Workshops](https://www.insiderlondon.com/london/company-visits/) as well as pioneering sustainable fashion brands. Get in touch via [contact@insiderlondon.com](contact@insiderlondon.com) to book your visit today.*
+*Insider London is proud to partner with Entocycle for [Company Visits and Workshops](https://www.insiderlondon.com/london/company-visits/) as well as pioneering sustainable fashion brands. Get in touch via [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to book your visit today.*

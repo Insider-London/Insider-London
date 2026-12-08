@@ -35,7 +35,7 @@ Avtrain's innovative approach to aviation training is an excellent fit for Dubli
  
 In part, this can be attributed to the support strat-ups have received from the Guinness Enterprise Centre (GEC), which has played a crucial role in helping companies grow and expand. The GEC provides a range of resources and services, including office space, mentorship, and networking opportunities, to help entrepreneurs succeed. By being located in the GEC, Avtrain has been able to tap into a vibrant community of like-minded business people, as well as access the resources and expertise needed to thrive.
 
-*Insider London is proud to partner with [Avtrain](https://avtrain.aero/). If you're interested in exploring Dublin's start-up scene and learning more about innovative companies, Insider London has the perfect opportunity. Our bespoke [company visit](https://www.insiderlondon.com/europe/dublin/) provides an exclusive opportunity to meet with the most innovative tech companies in the area and gain unique insights into their operations. Contact us at [contact@insiderlondon.com]("mailto=contact@insiderlondon.com") to start arranging your bespoke visit.*
+*Insider London is proud to partner with [Avtrain](https://avtrain.aero/). If you're interested in exploring Dublin's start-up scene and learning more about innovative companies, Insider London has the perfect opportunity. Our bespoke company visit provides an exclusive opportunity to meet with the most innovative tech companies in the area and gain unique insights into their operations. Contact us at [contact@insiderlondon.com](mailto:contact@insiderlondon.com) to start arranging your bespoke visit.*
 
 
 
