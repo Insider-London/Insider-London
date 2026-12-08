@@ -5,6 +5,7 @@ categories:
 - Business
 - Sustainability
 - Transport
+- Innovation
 tags:
 - Shanghai electric vehicle industry
 - NIO

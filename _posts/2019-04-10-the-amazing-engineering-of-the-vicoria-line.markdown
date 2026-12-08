@@ -1,13 +1,14 @@
 ---
-title: The Amazing Engineering of the Vicoria Line
+title: The Amazing Engineering of the Victoria Line
 date: 2019-04-10 12:44:00 Z
-permalink: "/blog/the-amazing-engineering-of-the-vicoria-line/"
+permalink: "/blog/the-amazing-engineering-of-the-victoria-line/"
 categories:
 - Transport
+- Engineering
 description: Fiercely practical, the construction of the Victoria line was an engineering
   marvel. A station leaflet from the epoch described “one of the most complicated
   engineering projects London has ever known”.
-heading: The Amazing Engineering of the Vicoria Line
+heading: The Amazing Engineering of the Victoria Line
 ---
 
 ![construction of the victoria line](/uploads/victoria%20line%20construction.jpg)

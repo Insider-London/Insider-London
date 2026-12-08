@@ -3,6 +3,7 @@ title: AR Art in Lockdown London
 date: 2021-01-06 10:25:00 Z
 categories:
 - Art and Culture
+- Technology
 tags:
 - London Street art
 - art

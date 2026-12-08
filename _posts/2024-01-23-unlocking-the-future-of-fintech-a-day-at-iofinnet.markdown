@@ -4,6 +4,7 @@ date: 2024-01-23 12:16:00 Z
 categories:
 - Business
 - Events
+- Technology
 tags:
 - blockchain
 - mpc

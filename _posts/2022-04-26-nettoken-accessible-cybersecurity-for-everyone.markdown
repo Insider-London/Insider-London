@@ -3,6 +3,7 @@ title: Nettoken - Accessible Cybersecurity for Everyone
 date: 2022-04-26 15:05:00 Z
 categories:
 - Business
+- Technology
 tags:
 - technology
 - cybersecurity

@@ -4,6 +4,7 @@ date: 2015-02-13 14:37:55 Z
 permalink: "/blog/10-great-facts-about-tower-42/"
 categories:
 - Architecture
+- Engineering
 tags:
 - modern architecture
 id: 24713

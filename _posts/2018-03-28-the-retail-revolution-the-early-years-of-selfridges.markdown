@@ -4,6 +4,7 @@ date: 2018-03-28 06:34:00 Z
 permalink: "/blog/selfridges-retail-design-revolution/"
 categories:
 - Marketing and Retail
+- Innovation
 description: For our West End Retail Design Tour, we take a look at the early years
   of London's first purpose-built department store to discover the distinctive origins
   of the modern shopping experience.

@@ -5,6 +5,7 @@ date: 2024-11-26 10:25:00 Z
 categories:
 - Business
 - Sustainability
+- Innovation
 tags:
 - sustainability
 - Design

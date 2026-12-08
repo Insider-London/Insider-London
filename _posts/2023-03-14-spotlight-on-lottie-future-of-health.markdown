@@ -3,6 +3,7 @@ title: Spotlight on Lottie - Future of Healthtech
 date: 2023-03-14 12:01:00 Z
 categories:
 - Business
+- Innovation
 tags:
 - entrepreneurship
 - start-ups

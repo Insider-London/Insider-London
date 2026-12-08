@@ -4,6 +4,7 @@ date: 2021-05-12 09:27:00 Z
 categories:
 - Sustainability
 - Marketing and Retail
+- Innovation
 tags:
 - biotechnology
 - fashion

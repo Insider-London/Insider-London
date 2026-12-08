@@ -4,6 +4,7 @@ title: 'Insider London Partners with Chiba Institute of Technology: Immersive Te
 date: 2025-05-29 08:53:00 Z
 categories:
 - Events
+- Technology
 tags:
 - technology
 - robotics

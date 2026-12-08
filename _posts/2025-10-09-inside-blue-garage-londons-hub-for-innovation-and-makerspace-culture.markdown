@@ -4,6 +4,8 @@ date: 2025-10-09 18:16:00 Z
 categories:
 - Business
 - Events
+- Engineering
+- Innovation
 tags:
 - engineering
 - innovation

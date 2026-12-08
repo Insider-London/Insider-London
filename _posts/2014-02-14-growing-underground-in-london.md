@@ -4,6 +4,7 @@ date: 2014-02-14 11:00:00 Z
 permalink: "/blog/growing-underground-in-london/"
 categories:
 - Sustainability
+- Engineering
 id: 13914
 author: london75
 guid: https://www.insiderlondon.com/?p=13914

@@ -4,6 +4,7 @@ date: 2024-11-14 17:31:00 Z
 categories:
 - Business
 - Finance
+- Innovation
 tags:
 - Artificial Intelligence
 - graduates

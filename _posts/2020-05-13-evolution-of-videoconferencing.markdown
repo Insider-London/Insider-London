@@ -3,6 +3,7 @@ title: The Evolution of Videoconferencing
 date: 2020-05-13 08:43:00 Z
 categories:
 - Business
+- Technology
 tags:
 - innovation
 - digital transformation

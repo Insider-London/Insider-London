@@ -4,6 +4,7 @@ date: 2026-06-02 15:29:00 Z
 categories:
 - Business
 - Art and Culture
+- Technology
 tags:
 - AI storytelling
 - AI film production

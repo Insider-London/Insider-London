@@ -4,6 +4,7 @@ date: 2022-02-01 11:14:00 Z
 categories:
 - Marketing and Retail
 - Business
+- Technology
 tags:
 - AI
 - technology

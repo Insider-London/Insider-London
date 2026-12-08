@@ -4,6 +4,7 @@ date: 2017-06-27 20:13:00 Z
 permalink: "/blog/using-technology-in-retail/"
 categories:
 - Marketing and Retail
+- Technology
 tags:
 - retail
 - SR

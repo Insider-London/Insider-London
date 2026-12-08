@@ -4,6 +4,7 @@ date: 2024-04-16 15:26:00 Z
 categories:
 - Business
 - Events
+- Technology
 tags:
 - sustainability
 - net-zero

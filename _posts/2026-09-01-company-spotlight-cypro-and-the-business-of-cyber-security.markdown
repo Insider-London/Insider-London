@@ -5,6 +5,7 @@ categories:
 - Business
 - Innovation
 - Finance
+- Technology
 tags:
 - CyPro
 - cyber security

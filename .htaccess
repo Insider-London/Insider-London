@@ -40,6 +40,7 @@
   RewriteRule ^blog/urban-bees-interview/ /blog/category/art-and-culture/ [END,R=301]
   RewriteRule ^londons-top-ten-skyscrapers-under-construction-in-2015/ /blog/category/architecture/ [END,R=301]
   RewriteRule ^blog/page/$ /blog/ [END,R=301]
+  RewriteRule ^blog/the-amazing-engineering-of-the-vicoria-line/?$ /blog/the-amazing-engineering-of-the-victoria-line/ [END,R=301]
 
 
   #-----------------Redirect to https-----------------

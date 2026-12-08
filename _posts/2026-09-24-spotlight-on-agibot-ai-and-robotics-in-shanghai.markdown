@@ -4,6 +4,7 @@ date: 2026-09-24 07:25:00 Z
 categories:
 - Innovation
 - Technology
+- Engineering
 tags:
 - Shanghai programme
 - humanoid robots

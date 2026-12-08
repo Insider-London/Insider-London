@@ -4,6 +4,7 @@ date: 2021-12-21 11:18:00 Z
 categories:
 - Sustainability
 - Business
+- Innovation
 tags:
 - sustainability
 - innovation

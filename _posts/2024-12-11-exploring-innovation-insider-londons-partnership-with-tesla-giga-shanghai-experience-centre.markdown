@@ -5,6 +5,7 @@ date: 2024-12-11 11:41:00 Z
 categories:
 - Events
 - Business
+- Engineering
 tags:
 - Shanghai
 - Tesla
