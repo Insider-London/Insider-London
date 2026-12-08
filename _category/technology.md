@@ -4,3 +4,4 @@ permalink: "/blog/category/technology/"
 tags:
 - Technology
 ---
+
