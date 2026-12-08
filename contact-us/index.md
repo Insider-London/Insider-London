@@ -9,10 +9,13 @@ guid: "/?page_id=3518"
 slide_template:
 - default
 layout: page
+enquiry_preview: true
 sitemap: false
 ---
 
-### Get in touch
+{% include enquiry-form.html id="contact-enquiry" contact_page=true %}
+
+<h2 id="get-in-touch" class="u-h3">Get in touch</h2>
 
 <ul class="list-bare">
   <li>

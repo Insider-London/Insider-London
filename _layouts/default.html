@@ -23,7 +23,9 @@ layout: compress
 
     {% include footer.html %}
 
-    {% include tour-enquiry-sticky.html %}
+    {% unless page.enquiry_preview %}
+      {% include tour-enquiry-sticky.html %}
+    {% endunless %}
 
     <!-- Look at loading scripts only where needed -->
     <script type="text/javascript" async src="{{ "/js/picturefill.min.js" | prepend: site.baseurl }}"></script>

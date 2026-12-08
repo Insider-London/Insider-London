@@ -16,6 +16,7 @@
   line-height: 1.15;
 }
 .enquiry-form__intro p { margin: 0 0 0.7rem; max-width: 32ch; }
+.enquiry-form__intro .enquiry-form__notice { color: #495971; font-size: 0.9rem; }
 .enquiry-form__email { color: inherit; overflow-wrap: anywhere; text-decoration: underline; }
 .enquiry-form__fields { min-width: 0; }
 .enquiry-form__fields label { display: block; color: inherit; font-weight: 700; margin-bottom: 0.35rem; }

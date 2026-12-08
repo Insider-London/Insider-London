@@ -2,7 +2,11 @@
   <div class="enquiry-form__intro">
     <h2 id="{{ include.id }}-heading">Make an enquiry</h2>
     <p>Tell us about your group and what you have in mind.</p>
-    <a class="enquiry-form__email" href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a>
+    {% if include.contact_page %}
+      <p class="enquiry-form__notice">Preview only. Your enquiry stays on this device.</p>
+    {% else %}
+      <a class="enquiry-form__email" href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a>
+    {% endif %}
   </div>
   <form class="enquiry-form__fields" method="dialog">
     <label for="{{ include.id }}-email">Your email</label>
@@ -12,6 +16,12 @@
     <p class="enquiry-form__limit" id="{{ include.id }}-limit">Up to 1,000 characters</p>
     <button class="enquiry-form__button c-btn c-btn--primary" type="submit" disabled>Check enquiry</button>
     <p class="enquiry-form__status" role="status"></p>
-    <noscript><p>To make an enquiry, email <a href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a>.</p></noscript>
+    <noscript>
+      {% if include.contact_page %}
+        <p>Please use the <a href="#get-in-touch">contact details below</a> to make an enquiry.</p>
+      {% else %}
+        <p>To make an enquiry, email <a href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a>.</p>
+      {% endif %}
+    </noscript>
   </form>
 </section>

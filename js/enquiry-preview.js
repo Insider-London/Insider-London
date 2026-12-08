@@ -1,15 +1,13 @@
 (function () {
   'use strict';
 
-  var review = document.querySelector('.enquiry-review');
-  if (!review) return;
-
-  var section = review.querySelector('[data-enquiry-form]');
+  var section = document.querySelector('[data-enquiry-form]');
+  if (!section) return;
   var form = section.querySelector('form');
   var message = form.querySelector('textarea');
   var limit = form.querySelector('.enquiry-form__limit');
   var status = form.querySelector('[role="status"]');
-  var choices = review.querySelectorAll('nav a');
+  var choices = document.querySelectorAll('.enquiry-review nav a');
 
   function showLayout() {
     var panel = window.location.hash === '#panel';
@@ -38,8 +36,10 @@
       status.textContent = 'Your enquiry is ready. This preview has kept it on this device.';
     }
   });
-  window.addEventListener('hashchange', showLayout);
   form.querySelector('button').disabled = false;
   updateMessage();
-  showLayout();
+  if (choices.length) {
+    window.addEventListener('hashchange', showLayout);
+    showLayout();
+  }
 }());

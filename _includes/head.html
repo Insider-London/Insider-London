@@ -24,6 +24,10 @@
   {% endif %}
 
   <link rel="preload" href="/js/nav-04-12-19.js" as="script">
+  {% if page.enquiry_preview %}
+    <link rel="stylesheet" href="{{ '/assets/css/enquiry-form.css' | relative_url }}">
+    <script defer src="{{ '/js/enquiry-preview.js' | relative_url }}"></script>
+  {% endif %}
 
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
