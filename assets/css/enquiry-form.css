@@ -86,6 +86,7 @@
 }
 .enquiry-review nav a[aria-current] { background: #192e51; border-color: #192e51; color: #fff; }
 @media (min-width: 48rem) {
+  .contact-us .enquiry-form--panel { margin-inline: auto; }
   .enquiry-form__identity { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 }
 @media (max-width: 42rem) {
