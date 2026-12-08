@@ -1,0 +1,30 @@
+services:
+  build:
+    image: insider-london-modernisation-preview:latest
+    build: .
+    network_mode: none
+    command: ["bundle", "exec", "jekyll", "build", "--source", "/site", "--destination", "/preview/site", "--config", "/site/_config.yml,/opt/preview/config.yml"]
+    volumes:
+      - ..:/site:ro
+      - output:/preview
+  web:
+    image: node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+    network_mode: bridge
+    depends_on:
+      build:
+        condition: service_completed_successfully
+    command: ["node", "/app/enquiry-server.mjs"]
+    user: node
+    read_only: true
+    ports:
+      - "127.0.0.1:4012:4012"
+    environment:
+      PORT: "4012"
+      ENQUIRY_BIND: "0.0.0.0"
+      ENQUIRY_PUBLIC_DIR: /preview/site
+      ENQUIRY_TEST_MODE: "1"
+    volumes:
+      - .:/app:ro
+      - output:/preview:ro
+volumes:
+  output:

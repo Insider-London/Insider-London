@@ -1,26 +1,27 @@
 <section class="enquiry-form" data-enquiry-form aria-labelledby="{{ include.id }}-heading">
   <div class="enquiry-form__intro">
     <h2 id="{{ include.id }}-heading">Make an enquiry</h2>
-    <p>Tell us about your group and what you have in mind.</p>
+    <p>Tell us about the group visit you’re planning, or ask us about an existing booking.</p>
     {% if include.contact_page %}
-      <p class="enquiry-form__notice">Preview only. Your enquiry stays on this device.</p>
+      <a class="enquiry-form__email" href="#get-in-touch">Contact us by email or phone</a>
     {% else %}
       <a class="enquiry-form__email" href="mailto:contact@insiderlondon.com">contact@insiderlondon.com</a>
     {% endif %}
   </div>
   <form class="enquiry-form__fields" method="dialog">
-    <fieldset disabled aria-labelledby="{{ include.id }}-heading">
+    <fieldset disabled aria-labelledby="{{ include.id }}-heading" aria-describedby="{{ include.id }}-required">
+      <p class="enquiry-form__required" id="{{ include.id }}-required">All fields are required unless marked optional.</p>
       <div class="enquiry-form__identity">
         <div>
           <label for="{{ include.id }}-name">Your name <span>(optional)</span></label>
           <input id="{{ include.id }}-name" name="name" type="text" autocomplete="name">
         </div>
         <div>
-          <label for="{{ include.id }}-email">Your email <span>(required)</span></label>
+          <label for="{{ include.id }}-email">Email address</label>
           <input id="{{ include.id }}-email" name="email" type="email" autocomplete="email" required>
         </div>
       </div>
-      <label for="{{ include.id }}-subject">Subject <span>(required)</span></label>
+      <label for="{{ include.id }}-subject">Subject</label>
       <select id="{{ include.id }}-subject" name="subject" required>
         <option value="" disabled selected>Choose a subject</option>
         <option>Educational tours</option>
@@ -30,11 +31,18 @@
         <option>An existing booking</option>
         <option>Something else</option>
       </select>
-      <label for="{{ include.id }}-message">Your enquiry <span>(required)</span></label>
-      <textarea id="{{ include.id }}-message" name="message" rows="4" maxlength="1000" required aria-describedby="{{ include.id }}-limit"></textarea>
+      <label for="{{ include.id }}-message">Your message</label>
+      <p class="enquiry-form__hint" id="{{ include.id }}-hint">For a new visit, include your dates and group size if you know them.</p>
+      <textarea id="{{ include.id }}-message" name="message" rows="4" maxlength="1000" required aria-describedby="{{ include.id }}-hint {{ include.id }}-limit"></textarea>
       <p class="enquiry-form__limit" id="{{ include.id }}-limit">Up to 1,000 characters</p>
-      <button class="enquiry-form__button c-btn c-btn--primary" type="submit">Check enquiry</button>
+      <div class="enquiry-form__trap" aria-hidden="true">
+        <label for="{{ include.id }}-website">Leave this field empty</label>
+        <input id="{{ include.id }}-website" type="text" name="website" autocomplete="off" tabindex="-1">
+      </div>
+      <div class="enquiry-form__challenge" hidden></div>
+      <button class="enquiry-form__button c-btn c-btn--primary" type="submit">Send enquiry</button>
       <p class="enquiry-form__status" role="status"></p>
+      <p class="enquiry-form__help" hidden>Try again or <a href="mailto:contact@insiderlondon.com">email Insider London</a>.</p>
     </fieldset>
     <noscript>
       {% if include.contact_page %}
