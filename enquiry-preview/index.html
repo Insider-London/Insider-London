@@ -1,0 +1,36 @@
+---
+layout: null
+title: Enquiry form preview
+permalink: /enquiry-preview/
+sitemap: false
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ page.title }} | Insider London</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/enquiry-form.css' | relative_url }}">
+</head>
+<body>
+  {% include header.html %}
+  <div class="enquiry-review">
+    <main class="o-wrapper u-padding-left-small u-padding-right-small u-padding-left@desktop u-padding-right@desktop">
+      <header class="enquiry-review__header">
+        <h1>Enquiry form preview</h1>
+        <p>Try either layout. This preview checks your details on this device.</p>
+        <nav aria-label="Compare form layouts">
+          <a href="#inline" aria-current="true">Inline form</a>
+          <a href="#panel">Compact panel</a>
+        </nav>
+      </header>
+      {% include enquiry-form.html id="enquiry" %}
+    </main>
+  </div>
+  {% include footer.html %}
+  <script src="{{ '/js/nav-04-12-19.js' | relative_url }}"></script>
+  <script src="{{ '/js/enquiry-preview.js' | relative_url }}"></script>
+</body>
+</html>

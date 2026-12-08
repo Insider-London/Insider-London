@@ -1,0 +1,75 @@
+/* The form inherits the Insider London typeface and button colours. */
+.enquiry-form {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  max-width: 57rem;
+  margin: 2rem 0 3.5rem;
+  padding: 2rem 0 0;
+  border-top: 2px solid #192e51;
+  color: #192e51;
+}
+.enquiry-form__intro h2 {
+  margin: 0 0 0.6rem;
+  color: inherit;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+.enquiry-form__intro p { margin: 0 0 0.7rem; max-width: 32ch; }
+.enquiry-form__email { color: inherit; overflow-wrap: anywhere; text-decoration: underline; }
+.enquiry-form__fields { min-width: 0; }
+.enquiry-form__fields label { display: block; color: inherit; font-weight: 700; margin-bottom: 0.35rem; }
+.enquiry-form__fields input,
+.enquiry-form__fields textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #647184;
+  border-radius: 2px;
+  background: #fff;
+  color: #202c3e;
+  font: inherit;
+  line-height: 1.4;
+}
+.enquiry-form__fields input { min-height: 2.75rem; margin-bottom: 1rem; }
+.enquiry-form__fields textarea { min-height: 7rem; resize: vertical; }
+.enquiry-form__fields .enquiry-form__limit { margin: 0.35rem 0 1.1rem; font-size: 0.875rem; }
+.enquiry-form__button { min-height: 2.75rem; padding: 0.6rem 1.25rem; border: 0; border-radius: 2px; font-weight: 700; }
+.enquiry-form__status { margin: 0.75rem 0 0; }
+.enquiry-form__status:empty { display: none; }
+.enquiry-form :focus-visible, .enquiry-review nav a:focus-visible {
+  outline: 3px solid #192e51;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+.enquiry-form--panel {
+  display: block;
+  max-width: 35rem;
+  border: 0;
+  background: #192e51;
+  color: #fff;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+}
+.enquiry-form--panel .enquiry-form__intro { margin-bottom: 1.25rem; }
+.enquiry-form--panel .enquiry-form__intro p { max-width: none; }
+.enquiry-form--panel :focus-visible { outline-color: #fff; box-shadow: 0 0 0 2px #192e51; }
+.enquiry-review { background: #fff; }
+.enquiry-review__header { padding: 1.5rem 0 0; }
+.enquiry-review__header h1 { margin: 0; font-size: 1.18rem; }
+.enquiry-review__header p { margin: 0.25rem 0 0.8rem; font-size: 0.925rem; }
+.enquiry-review nav { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.enquiry-review nav a {
+  padding: 0.5rem 0.85rem;
+  border: 1px solid #8a96a5;
+  border-radius: 2px;
+  color: #192e51;
+  font-weight: 700;
+  text-decoration: none;
+}
+.enquiry-review nav a[aria-current] { background: #192e51; border-color: #192e51; color: #fff; }
+@media (max-width: 42rem) {
+  .enquiry-form { display: block; margin-top: 1.25rem; padding-top: 1.25rem; }
+  .enquiry-form__intro { margin-bottom: 1.25rem; }
+  .enquiry-form--panel { padding: 1.25rem; }
+}
