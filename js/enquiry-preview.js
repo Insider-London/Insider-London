@@ -15,6 +15,7 @@
   var endpoint = section.getAttribute('data-enquiry-endpoint') || '/enquiry/submit.php';
   var active = null;
   var turnstileScript;
+  var turnstilePreload;
 
   function showLayout() {
     var panel = window.location.hash !== '#inline';
@@ -173,7 +174,9 @@
       }
       if (active !== check) return;
       check.mode = config.mode;
-      var provider = await loadTurnstile();
+      var provider = await turnstilePreload;
+      if (active !== check) return;
+      if (!provider) provider = await loadTurnstile();
       if (active !== check) return;
       challenge.hidden = false;
       status.textContent = config.mode === 'test' ? 'Preview security check. Follow any instructions above.' : 'Please complete the security check above.';
@@ -225,6 +228,13 @@
   });
   form.querySelector('fieldset').disabled = false;
   updateMessage();
+  // Download the library early. Only Send starts a challenge or requests a token.
+  if (window.fetch && window.AbortController) {
+    turnstilePreload = loadTurnstile().catch(function () {
+      // A failed background load gets one fresh attempt when the visitor submits.
+      return null;
+    });
+  }
   if (choices.length) {
     window.addEventListener('hashchange', showLayout);
     showLayout();
