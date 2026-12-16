@@ -62,9 +62,7 @@ Entrepreneurs already use the Library’s [Business & IP Centre](https://www.bl.
 
 #### A garden with a 999-year lease
 
-If you remember the [Story Garden behind the Library](https://www.bl.uk/about/projects/transforming-the-library/st-pancras), you might be wondering where it went.
-
-Back in 2009, the charity Global Generation began growing vegetables in builders’ skips on a plot [now occupied by one of Google’s offices](https://www.globalgeneration.org.uk/stories/gardens-of-a-thousand-hands). The skips were a practical choice. When the developers needed the land, [two tractors towed the garden past both stations](https://www.kingscross.co.uk/press/2011/08/15/press-release-2011-08-15).
+If you remember the [Story Garden behind the Library](https://www.bl.uk/about/projects/transforming-the-library/st-pancras), you might be wondering where it went. Back in 2009, the charity Global Generation began growing vegetables in builders’ skips on a plot [now occupied by one of Google’s offices](https://www.globalgeneration.org.uk/stories/gardens-of-a-thousand-hands). The skips were a practical choice. When the developers needed the land, [two tractors towed the garden past both stations](https://www.kingscross.co.uk/press/2011/08/15/press-release-2011-08-15).
 
 Several moves later, the Library extension meant packing up again. The gardeners even took [a pear tree](https://www.globalgeneration.org.uk/stories/making-the-story-garden-was-a-bit-like-making-lunch) with them.
 
@@ -78,7 +76,7 @@ Back outside King’s Cross station, look across Euston Road at the glass fronta
 <em>Belgrove House, October 2026. <a href="https://commons.wikimedia.org/wiki/File:Belgrove_House_Euston_Road_London_Oct26_01.jpg">Malcolmxl5 via Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</em>
 
 
-Then pharmaceutical company Merck [scrapped plans for its research centre](https://www.itv.com/news/2026-12-02/microsoft-to-join-tech-rivals-with-office-move-to-londons-knowledge-quarter). On 3 December, [Microsoft announced](https://ukstories.microsoft.com/features/microsoft-strengthens-uk-presence-with-move-to-landmark-london-office-in-kings-cross/) that it would move its main London office here from Paddington in autumn 2028. It also plans to work with Camden Council to offer local schools and community groups training in AI and digital skills.
+Then pharmaceutical company Merck [scrapped plans for its research centre](https://www.itv.com/news/2026-12-02/microsoft-to-join-tech-rivals-with-office-move-to-londons-knowledge-quarter). On 3 December, [Microsoft announced](https://ukstories.microsoft.com/features/microsoft-strengthens-uk-presence-with-move-to-landmark-london-office-in-kings-cross/) that it would move its main London office here from Paddington in autumn 2028. It also plans to work with Camden Council to offer local schools and community groups training in AI and digital skills. 
 
 You may well have beaten Microsoft to it. A [step-free entrance to King’s Cross St Pancras Underground station](https://www.ahmm.co.uk/news/2026/new-tube-entrance-opens-at-belgrove-house/) opened on the corner of the building in September.
 
