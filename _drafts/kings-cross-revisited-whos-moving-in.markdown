@@ -46,10 +46,8 @@ The opening exhibition, [*Intelligences*](https://aiexchange.space/exhibition/),
 
 In another, *Deviation Game*, the challenge is to draw something your fellow players can recognise but the computer can’t. Once you’ve fooled it, you can delete your drawing or let the AI learn from it. It left us wondering how often we get that choice when we share our work online.
 
-![Colourful interactive installations inside AI.Exchange at Platform 37.](/uploads/ai-exchange.jpg)
-
-![The Deviation Game shows a drawing of a cat that both the humans and the AI recognise.](/uploads/deviation-game.jpg)
-<em>Intelligences at AI.Exchange, including Deviation Game by Tomo Kihara and Playfool. Insider London.</em>
+![Interactive installations at Google’s AI.Exchange exhibition and the Deviation Game at Platform 37, King’s Cross, London.](/uploads/ai-exchange-intelligences-deviation-game.jpg)
+<em>Intelligences at AI.Exchange, including Deviation Game by Tomo Kihara and Playfool. Photos by Insider London.</em>
 
 #### What’s going up behind the British Library?
 
@@ -57,9 +55,7 @@ On the other side of St Pancras, we stopped at the hoardings behind the British 
 
 The Library and its Japanese partner, Mitsui Fudosan, [broke ground on 21 September](https://blextension.co.uk/construction-news/). Their [£1.1 billion project](https://blextension.co.uk/about-the-extension/) will add 100,000 sq ft of public space for the Library and six times as much commercial space for businesses in London’s Knowledge Quarter. Why here? Mitsui points to the chance for companies to work with scientists at the neighbouring Francis Crick Institute. Completion is expected in 2032.
 
-![The proposed British Library extension seen from Midland Road, with red frames and glazed upper floors.](/uploads/library-exterior.jpg)
-
-![Books suspended above visitors in the proposed British Library foyer.](/uploads/library-foyer.jpg)
+![Architectural visualisations of the British Library extension at St Pancras, showing the proposed exterior and new public foyer.](/uploads/british-library-extension-proposals.jpg)
 <em><a href="https://www.bl.uk/about/projects/transforming-the-library/st-pancras">British Library proposals</a>. Exterior © Miller Hare, foyer © RSHP. AI-retouched photographs of site hoardings.</em>
 
 Entrepreneurs already use the Library’s [Business & IP Centre](https://www.bl.uk/hubs/business) to research their markets and search for patents. The planned [workshops](https://blextension.co.uk/mitsui-fudosan-uk-celebrates-british-library-extension-groundbreaking-with-special-ceremony-on-site/) will give them somewhere to build and test prototypes, too.
@@ -78,8 +74,9 @@ In July 2026, the [New Story Garden](https://www.globalgeneration.org.uk/our-gar
 
 Back outside King’s Cross station, look across Euston Road at the glass frontage of Belgrove House. The [architects designed those windows](https://www.ahmm.co.uk/news/2025/belgrove-house-tops-out/) so that passers-by could watch scientists at work in laboratories.
 
-![Belgrove House on Euston Road with the new Underground entrance below its glass frontage.](/uploads/belgrove-house.jpg)
+![Belgrove House on Euston Road with the new Underground entrance below its glass frontage.](/uploads/belgrove-house-resized.jpg)
 <em>Belgrove House, October 2026. <a href="https://commons.wikimedia.org/wiki/File:Belgrove_House_Euston_Road_London_Oct26_01.jpg">Malcolmxl5 via Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</em>
+
 
 Then pharmaceutical company Merck [scrapped plans for its research centre](https://www.itv.com/news/2026-12-02/microsoft-to-join-tech-rivals-with-office-move-to-londons-knowledge-quarter). On 3 December, [Microsoft announced](https://ukstories.microsoft.com/features/microsoft-strengthens-uk-presence-with-move-to-landmark-london-office-in-kings-cross/) that it would move its main London office here from Paddington in autumn 2028. It also plans to work with Camden Council to offer local schools and community groups training in AI and digital skills.
 
