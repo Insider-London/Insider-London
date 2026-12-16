@@ -1,6 +1,6 @@
 ---
 title: |-
-  King’s Cross Revisited
+  King’s Cross Revisited:
   Who’s Moving In?
 date: 2026-12-16 09:48:00 Z
 categories:
