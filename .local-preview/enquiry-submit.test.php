@@ -67,7 +67,7 @@ try {
     $accept = function (...$args) use (&$mail): bool { $mail[] = $args; return true; };
     enquiryDeliver($post, $settings, $verify, $accept);
     [$recipient, $subject, $body, $headers] = $mail[0];
-    check($recipient === 'contact@example.org' && $headers['From'] === 'website@example.org'
+    check($recipient === 'contact@example.org' && $headers['From'] === 'Insider London <website@example.org>'
         && $headers['Reply-To'] === 'test@example.org', 'Trusted envelope');
     check($subject === 'Insider London enquiry - Company visits', 'Subject allowlist');
     $decoded = base64_decode($body, true);

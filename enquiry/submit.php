@@ -165,7 +165,7 @@ function enquiryDeliver(array $values, array $settings, callable $verify, callab
     $text = 'Subject: ' . $values['subject'] . "\nReply email: " . $values['email'] . "\n";
     if ($name !== '') $text .= 'Name: ' . $name . "\n";
     $text .= "\n" . str_replace(["\r\n", "\r"], "\n", trim($values['message']));
-    $headers = ['From' => $settings['from'], 'Reply-To' => $values['email'],
+    $headers = ['From' => 'Insider London <' . $settings['from'] . '>', 'Reply-To' => $values['email'],
         'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8',
         'Content-Transfer-Encoding' => 'base64'];
     $encoded = chunk_split(base64_encode($text), 76, "\r\n");

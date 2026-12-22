@@ -43,7 +43,7 @@ Configure these settings on the host, either as environment variables or in `ins
 | `ENQUIRY_HOSTNAME` | The canonical website hostname visitors use, without a scheme or path. |
 | `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` | The company's live Turnstile key pair. Only the site key goes to the browser. |
 | `ENQUIRY_STATE_DIR` | An absolute path outside the public website for rate-limit counters. Give the PHP user ownership and owner-only permissions (`0700`), or let PHP create it under a writable private parent. |
-| `ENQUIRY_FROM` | A sender the website's mail service is authorised to use. The default is `website@insiderlondon.com`. |
+| `ENQUIRY_FROM` | An authorised email address only. The form adds the display name “Insider London” and uses `website@insiderlondon.com` by default. |
 | `ENQUIRY_RECIPIENT` | The team inbox for enquiries. The default is the site's published address, `contact@insiderlondon.com`. |
 
 After publishing with approval, submit one agreed test enquiry, confirm it reaches the team inbox and check that **Reply** addresses the visitor. PHP reports when the mail service accepts the message. Inbox receipt needs that final check.

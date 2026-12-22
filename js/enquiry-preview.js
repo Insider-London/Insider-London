@@ -141,9 +141,7 @@
         // The enquiry succeeded even if the browser could not open the dialog.
       }
     }
-    var receipt = confirmation && confirmation.querySelector('p');
-    status.textContent = receipt ? receipt.textContent.trim()
-      : 'We have received your enquiry and we will get back to you shortly.';
+    status.textContent = 'Thank you for your enquiry. We’ll be in touch shortly.';
   }
 
   async function verifyToken(check, token) {

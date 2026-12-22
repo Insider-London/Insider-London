@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import { runInNewContext } from 'node:vm';
 
 const source = await readFile(new URL('../js/enquiry-preview.js', import.meta.url), 'utf8');
-const receipt = 'We have received your enquiry and we will get back to you shortly.';
+const receipt = 'Thank you for your enquiry. We’ll be in touch shortly.';
 
 // Only the form controls and browser APIs used by the real script are simulated.
 function openContact({ mode = 'live', previewOnly = false, dialogSupport = 'native', intercept,
@@ -19,7 +19,7 @@ function openContact({ mode = 'live', previewOnly = false, dialogSupport = 'nati
   const challenge = { hidden: true, clientWidth: 360 };
   const button = { disabled: false, focused: false, focus() { this.focused = true; } };
   const dialog = Object.assign(new EventTarget(), {
-    open: false, shown: 0, querySelector: selector => selector === 'p' ? { textContent: receipt } : null,
+    open: false, shown: 0,
     showModal() {
       if (dialogSupport === 'throws') throw new Error('Dialog unavailable');
       this.open = true;
@@ -192,7 +192,7 @@ test('confirmed live delivery falls back inline when the dialog is missing or ca
   for (const dialogSupport of ['missing', 'unsupported', 'throws']) {
     const page = await submitWith({ dialogSupport });
     assert.equal(page.dialog.shown, 0);
-    assert.ok(page.status.textContent.includes(receipt));
+    assert.equal(page.status.textContent, receipt);
     assert.equal(page.form.resets, 1);
   }
 });

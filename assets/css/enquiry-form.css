@@ -81,8 +81,9 @@
 .enquiry-form__confirmation::backdrop { background: rgba(11, 25, 48, 0.65); }
 .enquiry-form__confirmation h2 {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
+  text-wrap: balance;
   gap: 0.65rem;
   margin: 0 0 0.75rem;
   color: inherit;
