@@ -63,9 +63,38 @@
 .enquiry-form--panel .enquiry-form__intro { margin-bottom: 1.25rem; }
 .enquiry-form--panel .enquiry-form__hint, .enquiry-form--panel .enquiry-form__limit { color: #edf1f7; }
 .enquiry-form--panel :focus-visible { outline-color: #fff; box-shadow: 0 0 0 2px #192e51; }
+.enquiry-form__confirmation:not([open]) { display: none; }
+.enquiry-form__confirmation {
+  box-sizing: border-box;
+  width: min(26rem, 90%);
+  max-width: none;
+  max-height: 90%;
+  overflow: auto;
+  margin: auto;
+  padding: min(8vw, clamp(1.5rem, 5vw, 2.25rem));
+  border: 0;
+  border-radius: 2px;
+  background: #fff;
+  color: #192e51;
+  text-align: center;
+}
+.enquiry-form__confirmation::backdrop { background: rgba(11, 25, 48, 0.65); }
+.enquiry-form__confirmation h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 0 0 0.75rem;
+  color: inherit;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+.enquiry-form__confirmation p { margin: 0 0 1.5rem; line-height: 1.5; text-wrap: balance; }
+.enquiry-form__confirmation h2:focus-visible,
+.enquiry-form__confirmation button:focus-visible { outline-color: #192e51; box-shadow: 0 0 0 2px #fff; }
 .contact-methods { max-width: 64rem; padding: 1.55rem 0 2rem; border-top: 1px solid #c5cbd2; color: #192e51; }
 .contact-methods h2 { margin: 0 0 1.1rem; font-size: 1.45rem; color: inherit; }
-.contact-methods dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 0; }
+.contact-methods dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); gap: 1rem; margin: 0; }
 .contact-methods dt { margin-bottom: 0.2rem; font-size: 0.875rem; font-weight: 700; }
 .contact-methods dd { margin: 0; }
 .contact-methods a { color: inherit; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 0.18em; }

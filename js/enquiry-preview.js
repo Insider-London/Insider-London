@@ -10,6 +10,7 @@
   var help = form.querySelector('.enquiry-form__help');
   var challenge = form.querySelector('.enquiry-form__challenge');
   var submit = form.querySelector('button[type="submit"]');
+  var confirmation = section.querySelector('.enquiry-form__confirmation');
   var choices = document.querySelectorAll('.enquiry-review nav a');
   var previewOnly = section.getAttribute('data-enquiry-preview') === 'true';
   var endpoint = section.getAttribute('data-enquiry-endpoint') || '/enquiry/submit.php';
@@ -101,6 +102,50 @@
     return 'The enquiry service is unavailable. Your details are still here.';
   }
 
+  // SiteGround may require a first-party browser cookie on both requests.
+  // Never follow a redirect with a visitor's enquiry or send cookies to the review API.
+  async function requestEnquiry(check, payload) {
+    var options = {
+      mode: 'same-origin',
+      credentials: previewOnly ? 'omit' : 'same-origin',
+      redirect: 'error',
+      cache: 'no-store',
+      signal: check.controller.signal,
+      headers: {'Accept': 'application/json'}
+    };
+    if (payload) {
+      options.method = 'POST';
+      options.headers['Content-Type'] = 'application/json';
+      options.body = JSON.stringify(payload);
+    }
+    var response = await fetch(endpoint, options);
+    var type = response.headers.get('Content-Type') || '';
+    if (!/^application\/json(?:\s*;|$)/i.test(type)) {
+      // An HTML challenge or error page cannot confirm configuration or delivery.
+      throw new Error('Expected JSON');
+    }
+    return {ok: response.ok, data: await response.json()};
+  }
+
+  function acknowledgeEnquiry() {
+    if (confirmation && typeof confirmation.showModal === 'function') {
+      try {
+        confirmation.showModal();
+        // At large text sizes, focusing Close can scroll the receipt out of view.
+        if (confirmation.scrollTop > 0) {
+          confirmation.querySelector('h2').focus();
+          confirmation.scrollTop = 0;
+        }
+        return;
+      } catch (error) {
+        // The enquiry succeeded even if the browser could not open the dialog.
+      }
+    }
+    var receipt = confirmation && confirmation.querySelector('p');
+    status.textContent = receipt ? receipt.textContent.trim()
+      : 'We have received your enquiry and we will get back to you shortly.';
+  }
+
   async function verifyToken(check, token) {
     if (active !== check || check.verifying) return;
     if (!form.reportValidity()) {
@@ -119,16 +164,8 @@
     status.textContent = previewOnly ? 'Verifying the security check…' : 'Sending your enquiry…';
     deadline(check, 20000);
     try {
-      var response = await fetch(endpoint, {
-        method: 'POST',
-        mode: 'same-origin',
-        credentials: 'omit',
-        redirect: 'error',
-        signal: check.controller.signal,
-        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify(payload)
-      });
-      var result = await response.json();
+      var response = await requestEnquiry(check, payload);
+      var result = response.data;
       if (active !== check) return;
       if (!response.ok || !result || result.ok !== true) {
         finish(check, failureMessage(result && result.error), true);
@@ -142,10 +179,12 @@
       if (result.delivered !== true) throw new Error('Delivery unconfirmed');
       form.reset();
       updateMessage();
-      var confirmation = check.mode === 'test'
-        ? 'Thank you. Your test enquiry was captured in the local preview.'
-        : 'Thank you. Your enquiry has been submitted.';
-      finish(check, confirmation, false);
+      if (check.mode === 'test') {
+        finish(check, 'Thank you. Your test enquiry was captured in the local preview.', false);
+        return;
+      }
+      finish(check, '', false);
+      acknowledgeEnquiry();
     } catch (error) {
       var text = previewOnly ? 'We couldn’t verify the security check.' : 'We couldn’t confirm whether your enquiry was sent. Your details are still here.';
       finish(check, text, true);
@@ -160,15 +199,8 @@
     status.textContent = 'Loading the security check…';
     deadline(check, 25000);
     try {
-      var response = await fetch(endpoint, {
-        mode: 'same-origin',
-        credentials: 'omit',
-        redirect: 'error',
-        cache: 'no-store',
-        signal: check.controller.signal,
-        headers: {'Accept': 'application/json'}
-      });
-      var config = response.ok && await response.json();
+      var response = await requestEnquiry(check);
+      var config = response.ok && response.data;
       if (!config || config.ok !== true || !config.sitekey || (config.mode !== 'test' && config.mode !== 'live')) {
         throw new Error('Security check unavailable');
       }
@@ -196,10 +228,15 @@
         }
       });
     } catch (error) {
-      finish(check, 'The security check is unavailable.', true);
+      finish(check, check.mode
+        ? 'The security check couldn’t load in this browser. Your details are still here.'
+        : 'The website couldn’t start the security check. Your details are still here.', true);
     }
   }
 
+  if (confirmation) {
+    confirmation.addEventListener('close', function () { submit.focus(); });
+  }
   form.addEventListener('input', function () {
     if (active && !active.verifying) {
       finish(active, 'Your details have changed. Select Send when you’re ready.', false);
